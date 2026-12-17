@@ -2,7 +2,6 @@
 <?php
 include "koneksi.php";
 
-// PROSES PENGURUSAN BERKAS
 if (isset($_POST['simpan'])) {
 
     $nama = $_POST['nama'];
@@ -97,3 +96,7 @@ while ($row = mysqli_fetch_assoc($data)) {
 <?php } ?>
 
 </table>
+
+
+
+
