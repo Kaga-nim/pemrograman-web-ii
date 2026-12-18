@@ -1,7 +1,7 @@
 <?php
 echo "<h2>FORM PENDAFTARAN</h2>";
 ?>
-
+ 
 <form method="post">
 <input type="text" name="nama" placeholder="Nama Lengkap">
 <input type="email" name="email" placeholder="Email">
